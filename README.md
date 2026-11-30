@@ -1,5 +1,7 @@
 # Research protocol and data templates: Innovation disclosure and firm value in Saudi non-financial listed firms (2019–2025)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24694620.svg)](https://doi.org/10.5281/zenodo.24694620)
+
 **Author:** Rabia Bousbia Laiche (ORCID [0000-0002-0150-4310](https://orcid.org/0000-0002-0150-4310)), University of El Oued, Algeria
 **Version:** 0.1.0, pre-data (30 November 2026)
 
