@@ -1,0 +1,12 @@
+{
+  "title": "Research protocol and data templates: Innovation disclosure and firm value in Saudi non-financial listed firms (2019–2025)",
+  "upload_type": "publication",
+  "publication_type": "workingpaper",
+  "description": "<p>Pre-data research protocol: coding manual, initial lexicon, six-dimension quality rubric, firm-year and sentence-level database templates, and Python code (PDF sentence extraction, measure construction with one-year lags, two-way fixed-effects estimation with firm-clustered errors, validation metrics). No company data or results are included; the pipeline is tested on clearly labelled synthetic data only.</p>",
+  "creators": [{"name": "Bousbia Laiche, Rabia", "affiliation": "University of El Oued (Université Chahid Hamma Lakhdar), Algeria", "orcid": "0000-0002-0150-4310"}],
+  "keywords": ["innovation disclosure", "textual analysis", "firm value", "Tobin's Q", "panel data", "Saudi Arabia", "research protocol"],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "version": "0.1.0",
+  "language": "eng"
+}

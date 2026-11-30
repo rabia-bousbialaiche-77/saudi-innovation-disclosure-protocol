@@ -1,0 +1,9 @@
+variable,definition,timing,formula
+Q,Firm value (Tobin's Q approximation; not replacement-cost Q),end of year t,(MVE + TL) / TA
+ID,Innovation disclosure intensity,report of year t-1,100 * N_innovation / N_narrative
+QUAL,Innovation disclosure quality (fixed denominator),report of year t-1,sum of six dimension scores (0/1/2) / 12
+SIZE,Firm size,t-1,ln(total assets)
+ROA,Profitability,t-1,net income / average total assets (requires opening balance)
+LEV,Leverage,t-1,total liabilities / total assets
+CASH,Liquidity,t-1,cash and equivalents / total assets
+LENGTH,Narrative length,report of year t-1,ln(number of words in eligible narrative)

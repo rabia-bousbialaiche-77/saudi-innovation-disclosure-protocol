@@ -1,0 +1,7 @@
+category_id,category,candidate_terms,acceptance_rule
+RD,Research and development,"research and development; R&D; prototype; pilot study; laboratory",Linked to a programme product or process of the company itself
+PS,Products and services,"new product; product development; new service; new platform; launched",Novelty or improvement made explicit; listing a routine service is not enough
+PR,Process innovation,"process innovation; pilot plant; advanced manufacturing; automation of; new process",A specific operational change; generic mention of technology is not accepted
+IP,Knowledge and intellectual property,"patent; technology licensing; research partnership; technology transfer; licence agreement",Patent licence or partnership tied to an innovative activity
+CM,Commercialisation,"commercialization; commercialisation; product launch; scale-up; go-to-market",Launch or scale-up tied to an identified development output
+RO,Resources and outputs,"R&D expenditure; technology centre; innovation centre; innovation KPI; innovation team",Resource or output directly related to innovative activity

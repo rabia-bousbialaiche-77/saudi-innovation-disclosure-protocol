@@ -1,0 +1,7 @@
+dimension_id,dimension,qualifying_content,score_0,score_1,score_2
+QRD,Research and development,Development project or programme linked to the business with a clear stage,No disclosure,Specific description without traceable evidence,Specific description supported by evidence (project name and stage / spending / output count / KPI)
+QPS,Product and service innovation,New product or service or substantial improvement stating what changed,No disclosure,Specific description without traceable evidence,Specific description supported by evidence
+QPR,Process innovation,Specific operational or manufacturing change with mechanism or scope,No disclosure,Specific description without traceable evidence,Specific description supported by evidence
+QIP,Intellectual property and technology transfer,Patent licence or research partnership tied to a specific application,No disclosure,Specific description without traceable evidence,Specific description supported by evidence
+QRE,Resources and execution,Spending team centre or implementation schedule linked to innovation,No disclosure,Specific description without traceable evidence,Specific description supported by evidence
+QOU,Outputs and evaluation,Launch commercial application performance indicator or success/failure test,No disclosure,Specific description without traceable evidence,Specific description supported by evidence

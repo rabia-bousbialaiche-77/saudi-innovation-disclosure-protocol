@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+~$*.xlsx
+raw_reports/*.pdf
+data/
+results/

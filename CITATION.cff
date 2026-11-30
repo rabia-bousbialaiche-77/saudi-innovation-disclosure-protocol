@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this protocol or code, please cite it as below."
+title: "Research protocol and data templates: Innovation disclosure and firm value in Saudi non-financial listed firms (2019–2025)"
+type: software
+authors:
+  - family-names: "Bousbia Laiche"
+    given-names: "Rabia"
+    orcid: "https://orcid.org/0000-0002-0150-4310"
+    affiliation: "University of El Oued (Université Chahid Hamma Lakhdar), Algeria"
+version: "0.1.0"
+date-released: "2026-11-30"
+license: MIT
+keywords: ["innovation disclosure", "textual analysis", "Tobin's Q", "fixed effects", "Saudi Arabia", "research protocol"]
